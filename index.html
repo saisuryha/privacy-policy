@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Fit Squad</title>
+    <style>
+        :root {
+            /* Theme Colors based on Fit Squad's modern aesthetic */
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-light: #ffffff;
+            --text-dim: #e0e0e0;
+            --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: var(--primary-gradient);
+            background-attachment: fixed; /* Keeps gradient fixed during scroll */
+            color: var(--text-light);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Frosted Glass Effect Card */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+            padding: 40px;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 30px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-dim);
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 10px;
+            color: #fff;
+        }
+
+        p, ul {
+            font-size: 1rem;
+            color: var(--text-dim);
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #fff;
+        }
+
+        a {
+            color: #a3bffa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* Contact Section Specifics */
+        .contact-box {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        .email-link {
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: block;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 50px;
+            padding-bottom: 20px;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+            .glass-card {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Fit Squad</h1>
+            <div class="subtitle">Privacy Policy</div>
+            <div class="subtitle" style="font-size: 0.9rem; margin-top: 5px;">Last updated: December 2025</div>
+        </header>
+
+        <div class="glass-card">
+            <p>
+                Welcome to <strong>Fit Squad</strong>. We are committed to protecting your personal information and your right to privacy. 
+                This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application 
+                and social fitness services.
+            </p>
+            <p>
+                By using Fit Squad, you consent to the data practices described in this policy. If you do not agree with the terms of this privacy policy, 
+                please do not access the application.
+            </p>
+
+            <h2>1. Information We Collect</h2>
+            <p>We collect information that allows us to provide accurate fitness tracking and social features:</p>
+            <ul>
+                <li><strong>Personal Identity:</strong> We collect your name, username, and profile bio to create your unique identity within the Fit Squad community.</li>
+                <li><strong>Health & Fitness Data:</strong> We access your device's sensors (Step Counter/SensorManager) to track your daily steps, distance (km), and calories burned.</li>
+                <li><strong>Physical Metrics:</strong> Information such as height and weight is collected to improve the accuracy of calorie calculations and BMI tracking.</li>
+                <li><strong>Contact Data:</strong> Your email address and phone number are used for secure authentication, password recovery, and account management.</li>
+                <li><strong>Social Interactions:</strong> We store data regarding your friend lists ("Warriors"), challenge history, and social invitations to facilitate community competition.</li>
+            </ul>
+
+            <h2>2. How We Use Your Information</h2>
+            <p>The data we collect is used strictly to enhance your fitness experience:</p>
+            <ul>
+                <li>To provide real-time tracking of your physical activity and progress.</li>
+                <li>To generate dynamic leaderboards and rank you in global or friend challenges.</li>
+                <li>To facilitate social features, such as sending friend requests and challenge invites.</li>
+                <li>To authenticate your identity and secure your account against unauthorized access.</li>
+                <li>To analyze app performance and improve our features based on user activity trends.</li>
+            </ul>
+
+            <h2>3. Permissions We Request</h2>
+            <p>To function correctly, Fit Squad requires the following permissions on your Android device:</p>
+            <ul>
+                <li><strong>Activity Recognition:</strong> Required to detect steps and physical movement in the background.</li>
+                <li><strong>Internet Access:</strong> Required to sync your steps, goals, and challenge data with our secure servers.</li>
+                <li><strong>Camera (Optional):</strong> Required only if you use features that involve photo updates or specific ML Kit pose detection challenges.</li>
+            </ul>
+
+            <h2>4. Data Security</h2>
+            <p>
+                We value your trust in providing us your Personal Information. We implement administrative, technical, and physical security measures 
+                (including strict password policies and secure server communication) to protect your data. However, remember that no method of transmission over 
+                the internet or method of electronic storage is 100% secure and reliable.
+            </p>
+
+            <h2>5. Third-Party Services</h2>
+            <p>
+                We may employ third-party companies and individuals (such as Google Firebase or Analytics) to facilitate our Service. 
+                These third parties have access to your Personal Data only to perform these tasks on our behalf and are obligated not to disclose or use it for any other purpose.
+            </p>
+
+            <h2>6. Contact Us</h2>
+            <p>
+                If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us. 
+                We are happy to assist you.
+            </p>
+            
+            <div class="contact-box">
+                <span>Email us at:</span>
+                <a href="mailto:saisuryha12@gmail.com" class="email-link">saisuryha12@gmail.com</a>
+            </div>
+        </div>
+
+        <footer>
+            &copy; 2025 Fit Squad. All rights reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
